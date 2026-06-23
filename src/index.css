@@ -1,0 +1,78 @@
+body {
+  font-family: "Comic Sans MS", "Tahoma", sans-serif;
+  background-color: #e0f7fa;
+  margin: 0;
+}
+
+#kepala-web {
+  background-color: #008080;
+  color: yellow;
+  padding: 15px;
+  border-bottom: 5px solid #004d40;
+}
+
+h1 {
+  margin: 0;
+  text-shadow: 2px 2px 2px black;
+}
+
+.konten-tengah {
+  width: 90%;
+  margin: 20px auto;
+  background-color: white;
+  padding: 10px;
+  border: 1px dashed gray;
+}
+
+/* style untuk tombol */
+.tombol-sakti {
+  background-color: #ff9900;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: 2px solid #cc6600;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tombol-sakti:hover {
+  background-color: #ffcc00;
+  font-size: 20px; /* hover yg mengubah ukuran layout = ciri khas pemula */
+}
+
+/* kotak per produk pake float */
+.kotak-barang {
+  float: left;
+  width: 200px;
+  height: 350px;
+  border: 1px solid black;
+  margin: 10px;
+  padding: 5px;
+  background-color: #fffdd0;
+  text-align: center;
+}
+
+/* pembersih float */
+.clear {
+  clear: both;
+}
+
+.gambar-produk {
+  width: 150px;
+  height: 150px;
+}
+
+.harga-tag {
+  color: red;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.tulisan-footer {
+  text-align: center;
+  margin-top: 50px;
+  background-color: black;
+  color: white;
+  padding: 5px;
+}
